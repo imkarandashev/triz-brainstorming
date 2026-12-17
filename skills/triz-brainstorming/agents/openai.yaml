@@ -1,0 +1,4 @@
+interface:
+  display_name: "TRIZ Brainstorming"
+  short_description: "Inventive thinking with TRIZ and directed imagination"
+  default_prompt: "Use $triz-brainstorming to develop unconventional, useful ideas for my problem."
