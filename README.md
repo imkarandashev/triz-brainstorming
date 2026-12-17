@@ -73,11 +73,17 @@ Use the explicit invocation syntax supported by your agent (e.g. `$triz-brainsto
 
 ## Evaluation
 
-A small qualitative pilot compared five fresh baseline responses (ordinary generation **without a specialized brainstorming skill**) against five responses with TRIZ Brainstorming. An independent reviewer saw anonymized abbreviated answer extracts, with A/B order varied: four preferences for TRIZ (three narrow), one tie, no preference for the baseline. This is a directional observation, not an estimate of statistical superiority. No real-world implementation or verified scientific novelty is implied.
+In a comparison across five tasks (software architecture, research, engineering design, community traditions and gift design), the same AI model generated 15 answers in three modes. Independent AI reviewers scored the anonymized answers for originality, mechanism diversity, constraint fit, realism, problem reframing and testability.
 
-**Superpowers was not used as the control.** The pilot does not establish that TRIZ Brainstorming is better than Superpowers. A controlled comparison with Superpowers brainstorming, TRIZ, and their combination is a future benchmark.
+| Mode | Mean quality (/100) | Mean generation time* |
+| --- | ---: | ---: |
+| Superpowers Brainstorming | 85.75 | 58 s |
+| **TRIZ Brainstorming** | **90.75** | 89 s |
+| Superpowers + TRIZ | 85.50 | 90 s |
 
-See [evaluation protocol and limitations](benchmarks/README.md).
+TRIZ outscored Superpowers on four of five tasks, with its largest advantages in problem reframing and diversity of mechanisms.
+
+\* Timing covers two of the five tasks only, from the start of answer preparation to the saved draft; reviewing time is excluded. One response per mode per task and one reviewer per task make this a small exploratory comparison, not proof of universal superiority.
 
 ## Source and attribution
 
